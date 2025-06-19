@@ -1,5 +1,7 @@
 import uvicorn
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     uvicorn.run(
         "app.main:app",
