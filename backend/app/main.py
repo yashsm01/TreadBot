@@ -89,6 +89,8 @@ async def startup_event():
             else:
                 # Initialize notification service without Telegram
                 from app.services.notifications import notification_service
+import utils.transport
+import utils.session
                 notification_service.set_db(db)
                 logger.info("Notification service initialized with database session (Telegram disabled)")
 
