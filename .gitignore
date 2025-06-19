@@ -9,8 +9,6 @@ venv/
 env/
 
 # Environment variables
-.env
-.env.*
 
 # Logs
 *.log
@@ -36,9 +34,13 @@ build/
 *.pytest_cache/
 
 # IDE-specific files
-.vscode/
 .idea/
 *.iml
 
 # Submodule-specific
 TreadBot/.git
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
